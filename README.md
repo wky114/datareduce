@@ -9,7 +9,6 @@
 Word、PDF、扫描件、图片全覆盖，双 AI 流水线驱动，100% 本地部署。
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](./LICENSE)
-[![CI](https://github.com/wky114/datareduce/actions/workflows/ci.yml/badge.svg)](https://github.com/wky114/datareduce/actions/workflows/ci.yml)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#贡献)
 [![GitHub Stars](https://img.shields.io/github/stars/wky114/datareduce?style=social)](https://github.com/wky114/datareduce)
 
