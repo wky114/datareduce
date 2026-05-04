@@ -9,9 +9,9 @@ Define your own sensitive content. Anonymize anything: PII, trade secrets, medic
 Word, PDF, scans, images — dual AI pipelines, 100% on-premise.
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](./LICENSE)
-[![CI](https://github.com/TracyWang95/DataInfra-RedactionEverything/actions/workflows/ci.yml/badge.svg)](https://github.com/TracyWang95/DataInfra-RedactionEverything/actions/workflows/ci.yml)
+[![CI](https://github.com/wky114/datareduce/actions/workflows/ci.yml/badge.svg)](https://github.com/wky114/datareduce/actions/workflows/ci.yml)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
-[![GitHub Stars](https://img.shields.io/github/stars/TracyWang95/DataInfra-RedactionEverything?style=social)](https://github.com/TracyWang95/DataInfra-RedactionEverything)
+[![GitHub Stars](https://img.shields.io/github/stars/wky114/datareduce?style=social)](https://github.com/wky114/datareduce)
 
 English &nbsp;|&nbsp; **[中文](./README.md)**
 
@@ -81,8 +81,8 @@ Under the hood, a **dual-pipeline architecture** — OCR + NER for text entities
 > GPU services additionally require the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html).
 
 ```bash
-git clone https://github.com/TracyWang95/DataInfra-RedactionEverything.git
-cd DataInfra-RedactionEverything
+git clone https://github.com/wky114/datareduce.git
+cd datareduce
 
 # (Optional) Customize environment variables
 # Auth is enabled by default in .env.example. Only disable it for isolated local-only debugging.
@@ -116,8 +116,8 @@ Then open **http://localhost:3000**.
 #### 1. Clone and prepare models
 
 ```bash
-git clone https://github.com/TracyWang95/DataInfra-RedactionEverything.git
-cd DataInfra-RedactionEverything
+git clone https://github.com/wky114/datareduce.git
+cd datareduce
 
 # Download model weights
 # - HaS Text NER:  huggingface.co/xuanwulab/HaS_Text_0209_0.6B_Q4
@@ -408,7 +408,7 @@ Please see **[SECURITY.md](./SECURITY.md)** for our security policy and responsi
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=TracyWang95/DataInfra-RedactionEverything&type=Date)](https://star-history.com/#TracyWang95/DataInfra-RedactionEverything&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=wky114/datareduce&type=Date)](https://star-history.com/#wky114/datareduce&Date)
 
 If this project helps you, please consider giving it a star.
 

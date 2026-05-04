@@ -15,8 +15,8 @@ Thanks for your interest in contributing! 感谢你对本项目的关注！
 ### Option A: Docker Compose (recommended)
 
 ```bash
-git clone https://github.com/TracyWang95/DataInfra-RedactionEverything.git
-cd DataInfra-RedactionEverything
+git clone https://github.com/wky114/datareduce.git
+cd datareduce
 
 # CPU only (no AI model services)
 docker compose up -d
@@ -28,8 +28,8 @@ docker compose --profile gpu up -d
 ### Option B: Local Development (no Docker)
 
 ```bash
-git clone https://github.com/TracyWang95/DataInfra-RedactionEverything.git
-cd DataInfra-RedactionEverything
+git clone https://github.com/wky114/datareduce.git
+cd datareduce
 
 # 1. Backend (FastAPI)
 cd backend

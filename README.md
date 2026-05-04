@@ -9,9 +9,9 @@
 Word、PDF、扫描件、图片全覆盖，双 AI 流水线驱动，100% 本地部署。
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](./LICENSE)
-[![CI](https://github.com/TracyWang95/DataInfra-RedactionEverything/actions/workflows/ci.yml/badge.svg)](https://github.com/TracyWang95/DataInfra-RedactionEverything/actions/workflows/ci.yml)
+[![CI](https://github.com/wky114/datareduce/actions/workflows/ci.yml/badge.svg)](https://github.com/wky114/datareduce/actions/workflows/ci.yml)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#贡献)
-[![GitHub Stars](https://img.shields.io/github/stars/TracyWang95/DataInfra-RedactionEverything?style=social)](https://github.com/TracyWang95/DataInfra-RedactionEverything)
+[![GitHub Stars](https://img.shields.io/github/stars/wky114/datareduce?style=social)](https://github.com/wky114/datareduce)
 
 中文 &nbsp;|&nbsp; **[English](./README_en.md)**
 
@@ -83,8 +83,8 @@ Word、PDF、扫描件、图片全覆盖，双 AI 流水线驱动，100% 本地�
 > GPU 服务另需 [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html)。
 
 ```bash
-git clone https://github.com/TracyWang95/DataInfra-RedactionEverything.git
-cd DataInfra-RedactionEverything
+git clone https://github.com/wky114/datareduce
+cd datareduce
 
 # （可选）按需修改环境变量
 cp .env.example .env
@@ -119,8 +119,8 @@ docker compose --profile gpu up -d
 #### 1. 克隆仓库 & 准备模型
 
 ```bash
-git clone https://github.com/TracyWang95/DataInfra-RedactionEverything.git
-cd DataInfra-RedactionEverything
+git clone https://github.com/wky114/datareduce
+cd datareduce
 
 # 下载模型权重
 # - HaS Text NER:  huggingface.co/xuanwulab/HaS_Text_0209_0.6B_Q4
@@ -398,7 +398,7 @@ PR 检查清单：
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=TracyWang95/DataInfra-RedactionEverything&type=Date)](https://star-history.com/#TracyWang95/DataInfra-RedactionEverything&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=wky114/datareduce&type=Date)](https://star-history.com/#wky114/datareduce&Date)
 
 如果这个项目对你有帮助，请给一个 Star ⭐
 

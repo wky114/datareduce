@@ -75,10 +75,10 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement via
-[GitHub Security Advisories](https://github.com/TracyWang95/DataInfra-RedactionEverything/security/advisories/new)
+[GitHub Security Advisories](https://github.com/wky114/datareduce/security/advisories/new)
 or by contacting the maintainer through their [GitHub profile](https://github.com/TracyWang95).
 
-可通过 [GitHub Security Advisories](https://github.com/TracyWang95/DataInfra-RedactionEverything/security/advisories/new) 或维护者的 [GitHub 主页](https://github.com/TracyWang95) 向社区领导者报告滥用、骚扰或其他不可接受的行为。
+可通过 [GitHub Security Advisories](https://github.com/wky114/datareduce/security/advisories/new) 或维护者的 [GitHub 主页](https://github.com/TracyWang95) 向社区领导者报告滥用、骚扰或其他不可接受的行为。
 
 All complaints will be reviewed and investigated promptly and fairly.
 
